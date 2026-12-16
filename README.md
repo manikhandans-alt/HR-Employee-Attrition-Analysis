@@ -17,3 +17,18 @@ pip install -r requirements.txt
 
 ## Report
 The HTML report is available in the reports folder.
+
+## Task 2 - Report and Presentation
+
+This project includes:
+- HR Employee Attrition Analysis
+- Employee department analysis
+- Employee age distribution
+- Job satisfaction distribution
+- HTML visualization report
+
+## Key Deliverables
+
+1. Jupyter Notebook
+2. HTML Report
+3. Project Documentation
